@@ -44,6 +44,10 @@ Revisa siempre cifras, nombres y afirmaciones. No pegues datos personales o conf
 
 [Setters](https://github.com/blackholdconsulting/skills-setters) · [Closers](https://github.com/blackholdconsulting/skills-closers) · [Diseño web](https://github.com/blackholdconsulting/skills-diseno-web) · [SEO y GEO](https://github.com/blackholdconsulting/skills-seo-geo) · [Redes y contenido](https://github.com/blackholdconsulting/skills-redes-sociales) · [Publicidad digital](https://github.com/blackholdconsulting/skills-publicidad) · [Negocios locales](https://github.com/blackholdconsulting/skills-negocios-locales) · [Desarrollo de software](https://github.com/blackholdconsulting/skills-desarrollo-software) · [Agencias y gestión](https://github.com/blackholdconsulting/skills-agencias)
 
+## ¿Te ha servido?
+
+Déjale una estrella al repositorio. Ayuda a que otras personas lo encuentren y nos dice qué áreas ampliar.
+
 ## Mejoras
 
 Si una skill falla en tu caso, abre una incidencia con la petición, lo que esperabas y lo que salió. Sin datos privados.
